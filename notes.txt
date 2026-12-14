@@ -2,3 +2,4 @@ I am learning Linux
 I love python
 I am learning AI
 Linux is powerful
+GIt is useful
